@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-scrape-hotel-prices",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Scrape hotel prices from Google Hotels into structured JSON with the Apify Google Hotels Search Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-scrape-hotel-prices",
+      "source": "./apify-scrape-hotel-prices",
+      "skills": "./",
+      "description": "Scrape hotel prices from Google Hotels into structured JSON. Query by destination and stay dates; every property returns nightly and total rates, rating, review count, amenities, coordinates, and a property token for chaining into reviews or photos.",
+      "keywords": ["apify", "google-hotels", "hotels", "hotel-prices", "scraper", "json", "travel", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
