@@ -6,6 +6,7 @@ author_url: https://github.com/johnisanerd
 license: MIT
 metadata:
   version: "1.0"
+  keywords: "scrape hotel prices, hotel prices scraper, hotel data scraper, hotel prices api, google hotels, hotel rates dataset, apify"
 ---
 
 # Scrape Hotel Prices: Google Hotels to Structured JSON
